@@ -28,7 +28,7 @@ My approach to Data Science is "Business-First." I don't just build models; I so
 * **The Tech:** Built a **Random Forest** classifier using Stratified K-Fold Cross-Validation to ensure stability.
 * **The Impact:** Achieved **0.92 ROC-AUC** and optimized for **Recall (76%)** to prioritize catching defaulters over precision.
 
-#### 3. [E-Commerce Customer Segmentation](https://github.com/RohanDey11/Customer-Segmentation-)
+#### 3. [E-Commerce Customer Segmentation](https://github.com/RohanDey11/Customer-Segmentation-Behavioral-Analytics)
 * **The Goal:** Move beyond static rules to dynamic, behavioral customer profiling.
 * **The Tech:** Engineered **RFM Metrics** from 100k+ transactions and applied **K-Means Clustering** validated by Dendrograms.
 * **The Impact:** Identified 4 actionable personas (e.g., "Champions" vs. "At-Risk") to guide targeted retention strategies.
@@ -41,7 +41,7 @@ My approach to Data Science is "Business-First." I don't just build models; I so
 
 ---
 
-### mb Let's Connect
+### Let's Connect
 I am actively looking for **Data Science & Analyst roles**. If you need someone who understands the math *and* the market, let's chat.
 
 [![](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohan-dey1) &nbsp; [![](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deyrohan260@gmail.com)
