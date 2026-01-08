@@ -18,7 +18,7 @@ My approach to Data Science is "Business-First." I don't just build models; I so
 
 ### 🚀 Featured Projects
 
-#### 1. [Retail Demand Forecasting & Inventory Optimization](https://github.com/RohanDey11/Retail-Sales-Forecasting)
+#### 1. [Retail Demand Forecasting & Inventory Optimization](https://github.com/RohanDey11/Retail-Demand-Forecasting-and-inventory-optimization)
 * **The Goal:** Reduce inventory holding costs for a UK retailer by predicting weekly sales volatility.
 * **The Tech:** Implemented **Facebook Prophet** to handle multiplicative seasonality and holiday spikes, outperforming SARIMA.
 * **The Impact:** Optimized Safety Stock calculations, projecting a **~10% reduction in holding costs** by normalizing residual errors.
@@ -28,7 +28,7 @@ My approach to Data Science is "Business-First." I don't just build models; I so
 * **The Tech:** Built a **Random Forest** classifier using Stratified K-Fold Cross-Validation to ensure stability.
 * **The Impact:** Achieved **0.92 ROC-AUC** and optimized for **Recall (76%)** to prioritize catching defaulters over precision.
 
-#### 3. [E-Commerce Customer Segmentation](https://github.com/RohanDey11/Customer-Segmentation)
+#### 3. [E-Commerce Customer Segmentation](https://github.com/RohanDey11/Customer-Segmentation-)
 * **The Goal:** Move beyond static rules to dynamic, behavioral customer profiling.
 * **The Tech:** Engineered **RFM Metrics** from 100k+ transactions and applied **K-Means Clustering** validated by Dendrograms.
 * **The Impact:** Identified 4 actionable personas (e.g., "Champions" vs. "At-Risk") to guide targeted retention strategies.
