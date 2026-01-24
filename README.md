@@ -9,7 +9,7 @@ My approach to Data Science is "Business-First." I don't just build models; I so
 ---
 
 ### 🛠️ Technical Arsenal
-* **Languages:** Python, R, SQL, C++
+* **Languages:** Python, R, SQL
 * **Machine Learning:** Scikit-Learn, Random Forest, XGBoost, K-Means, DBSCAN
 * **Time Series & Econometrics:** Prophet, SARIMA, Statsmodels, Game Theory
 * **Data Viz & Tools:** Power BI, Tableau, Plotly, Seaborn, Git
